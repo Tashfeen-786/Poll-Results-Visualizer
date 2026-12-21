@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Poll Results Visualizer — Analytical Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:#f8fafc; color:#0f172a; margin:0; padding:32px; line-height:1.5; }
+  .container { max-width: 980px; margin: 0 auto; }
+  .hero { background: linear-gradient(135deg, #312e81, #3730a3 60%, #0284c7); color:#fff; padding:28px 32px; border-radius:14px; margin-bottom:24px; }
+  .hero h1 { margin:0 0 6px; font-size:26px; }
+  .hero p { margin:2px 0; opacity:0.92; font-size:14px; }
+  .kpi-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:14px; margin-bottom:24px; }
+  .kpi { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:16px; }
+  .kpi .lbl { font-size:12px; color:#64748b; text-transform:uppercase; letter-spacing:.04em; }
+  .kpi .num { font-size:22px; font-weight:700; color:#3730a3; margin-top:4px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:18px 20px; margin-bottom:14px; }
+  .badge { display:inline-block; font-size:11px; font-weight:600; color:#3730a3; background:#eef2ff; padding:3px 9px; border-radius:999px; margin-bottom:6px; }
+  h2 { font-size:18px; margin:24px 0 12px; color:#1e293b; border-bottom:2px solid #e2e8f0; padding-bottom:6px; }
+  h3 { margin:4px 0 8px; font-size:16px; }
+  .val { font-weight:700; color:#0f766e; margin:4px 0 10px; }
+  .muted { color:#64748b; }
+  .small { font-size:12px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden; border:1px solid #e2e8f0; }
+  th, td { padding:10px 14px; text-align:left; border-bottom:1px solid #e2e8f0; font-size:14px; }
+  th { background:#f1f5f9; font-weight:600; }
+  footer { margin-top:28px; text-align:center; font-size:12px; color:#64748b; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <h1>Poll Results Visualizer — Analytical Summary Report</h1>
+    <p>Student Technology and Learning Tool Preference Survey (Synthetic Demo)</p>
+    <p>Generated: 2026-12-21 19:45 &bull; Developed by Mohammad Tashfeen</p>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="lbl">Respondents</div><div class="num">600</div></div>
+    <div class="kpi"><div class="lbl">Valid Responses</div><div class="num">3460</div></div>
+    <div class="kpi"><div class="lbl">Top Tool (Q1)</div><div class="num">Python</div></div>
+    <div class="kpi"><div class="lbl">Avg Satisfaction</div><div class="num">3.87 / 5</div></div>
+  </div>
+  <h2>Q1: Preferred Tool Summary (with 95% Wilson CI)</h2>
+  <table>
+    <thead><tr><th>Option</th><th>Votes</th><th>Share (%)</th><th>95% Wilson CI</th></tr></thead>
+    <tbody><tr><td>Python</td><td>237</td><td>39.90%</td><td>[36.0%, 43.9%]</td></tr><tr><td>Excel</td><td>143</td><td>24.07%</td><td>[20.8%, 27.7%]</td></tr><tr><td>Power BI</td><td>103</td><td>17.34%</td><td>[14.5%, 20.6%]</td></tr><tr><td>Tableau</td><td>66</td><td>11.11%</td><td>[8.8%, 13.9%]</td></tr><tr><td>R</td><td>45</td><td>7.58%</td><td>[5.7%, 10.0%]</td></tr></tbody>
+  </table>
+  <h2>Key Analytical Insights</h2>
+  
+            <div class="card">
+              <div class="badge">Multiple-Choice</div>
+              <h3>Most Selected Option: Python</h3>
+              <p class="val">Python — 237 votes (39.9%) <span class="muted">(n = 594)</span></p>
+              <p><strong>Finding:</strong> &#x27;Python&#x27; received the highest share with 237 of 594 valid responses (39.9%).</p>
+              <p><strong>Interpretation:</strong> Within this filtered respondent group, &#x27;Python&#x27; leads preference ahead of other listed tools.</p>
+              <p><strong>Recommendation:</strong> Prioritize &#x27;Python&#x27; learning materials while reviewing whether smaller-share tools still serve specialized curriculum needs.</p>
+              <p class="muted small">Describes this filtered sample only; not a generalizable market share estimate.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Multiple-Choice</div>
+              <h3>Least Selected Option: R</h3>
+              <p class="val">R — 45 votes (7.58%) <span class="muted">(n = 594)</span></p>
+              <p><strong>Finding:</strong> &#x27;R&#x27; received the fewest selections with 45 of 594 valid responses (7.58%).</p>
+              <p><strong>Interpretation:</strong> Lower selection share may reflect niche usage rather than poor quality.</p>
+              <p><strong>Recommendation:</strong> Inspect satisfaction ratings specifically for &#x27;R&#x27; before deciding whether to expand or consolidate support.</p>
+              <p class="muted small">Share calculated on valid non-missing Q1 responses only.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Multiple-Select</div>
+              <h3>Top Learning Resource: YouTube Tutorials</h3>
+              <p class="val">64.83% of respondents (389 selections) <span class="muted">(n = 600)</span></p>
+              <p><strong>Finding:</strong> &#x27;YouTube Tutorials&#x27; was chosen by 389 of 600 valid respondents (64.83%). Average selections per respondent: 2.69.</p>
+              <p><strong>Interpretation:</strong> Respondents rely on multiple complementary resources rather than a single channel.</p>
+              <p><strong>Recommendation:</strong> Pair concise video walkthroughs with practical exercises when designing future workshops.</p>
+              <p class="muted small">Multiple-select percentages sum above 100% because respondents can select several options.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Yes / No</div>
+              <h3>Overall Satisfaction Share (Yes vs No)</h3>
+              <p class="val">Yes: 79.22% (469) | No: 20.78% (123) <span class="muted">(n = 592)</span></p>
+              <p><strong>Finding:</strong> 469 of 592 valid respondents (79.22%) answered &#x27;Yes&#x27;, while 123 (20.78%) answered &#x27;No&#x27;.</p>
+              <p><strong>Interpretation:</strong> Majority positive sentiment exists in this dataset, though a meaningful minority reports dissatisfaction.</p>
+              <p><strong>Recommendation:</strong> Segment &#x27;No&#x27; responses by tool and open-text feedback to target the highest-friction pain points.</p>
+              <p class="muted small">Denominator includes valid Yes/No responses only (missing excluded).</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Satisfaction (Likert)</div>
+              <h3>Average Resource Satisfaction Rating</h3>
+              <p class="val">Mean: 3.87 / 5 | Median: 4.0 / 5 <span class="muted">(n = 585)</span></p>
+              <p><strong>Finding:</strong> Across 585 valid ratings, average satisfaction is 3.87 (median = 4.0, std = 1.06). Top-two-box (4 or 5): 70.77%; bottom-two-box (1 or 2): 11.97%.</p>
+              <p><strong>Interpretation:</strong> Scores lean positive, with the bulk of respondents selecting Satisfied (4) or Very satisfied (5).</p>
+              <p><strong>Recommendation:</strong> Monitor bottom-two-box ratings (1–2) closely to identify targeted resource improvements.</p>
+              <p class="muted small">Invalid or out-of-range ratings were flagged and excluded from all averages.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Regional Analysis</div>
+              <h3>Highest Response Region: North</h3>
+              <p class="val">North — 181 responses (30.17%) <span class="muted">(n = 600)</span></p>
+              <p><strong>Finding:</strong> The &#x27;North&#x27; region contributed 181 responses (30.17% of region-labeled records).</p>
+              <p><strong>Interpretation:</strong> Overall aggregate metrics weigh responses from larger regions more heavily.</p>
+              <p><strong>Recommendation:</strong> Always compare regional preferences using percentages within each region, not raw vote counts alone.</p>
+              <p class="muted small">Groups with n &lt; 5 are suppressed in cross-tabs to protect privacy.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Regional Analysis</div>
+              <h3>Regional Satisfaction Spread</h3>
+              <p class="val">South (4.02) vs Central (3.61) — Δ 0.41 <span class="muted">(n = 585)</span></p>
+              <p><strong>Finding:</strong> Highest mean satisfaction is in &#x27;South&#x27; (4.02/5, n=126) and lowest is in &#x27;Central&#x27; (3.61/5, n=72).</p>
+              <p><strong>Interpretation:</strong> Observed mean gap of 0.41 points on a 5-point scale across qualifying regions.</p>
+              <p><strong>Recommendation:</strong> Review regional feedback comments before assuming region itself causes satisfaction differences.</p>
+              <p class="muted small">Correlation does not imply causation; test with Kruskal-Wallis to assess statistical evidence.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Demographic Comparison</div>
+              <h3>Leading Tool by Academic Track</h3>
+              <p class="val">5 tracks compared <span class="muted">(n = 594)</span></p>
+              <p><strong>Finding:</strong> Top preference per qualifying track — Business Analytics: Excel (29.32%, n=133); Commerce &amp; Finance: Excel (56.88%, n=109); Computer Science: Python (71.43%, n=119); Data Science: Python (55.8%, n=181); Other: Excel (36.54%, n=52).</p>
+              <p><strong>Interpretation:</strong> Different academic tracks gravitate toward distinct tools aligned with their typical tasks.</p>
+              <p><strong>Recommendation:</strong> Tailor onboarding tutorials by academic track rather than offering one generic track.</p>
+              <p class="muted small">All displayed groups meet minimum privacy threshold (n &gt;= 5).</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Response Trends</div>
+              <h3>Peak Weekly Activity: Week of 2026-12-06</h3>
+              <p class="val">70 submissions <span class="muted">(n = 596)</span></p>
+              <p><strong>Finding:</strong> Weekly submissions peaked in the week ending 2026-12-06 with 70 responses.</p>
+              <p><strong>Interpretation:</strong> Survey engagement concentrates around specific outreach windows rather than arriving uniformly.</p>
+              <p><strong>Recommendation:</strong> Schedule future survey reminders on high-engagement weekdays to sustain steady response flow.</p>
+              <p class="muted small">Invalid or blank timestamps were excluded from time-series aggregation.</p>
+            </div>
+            
+            <div class="card">
+              <div class="badge">Open-Text Feedback</div>
+              <h3>Most Mentioned Feedback Keywords</h3>
+              <p class="val">help (94), practice (91), datasets (86), better (80), charts (77) <span class="muted">(n = 509)</span></p>
+              <p><strong>Finding:</strong> Across 509 non-empty comments (84.83% of filtered records; 91 blank excluded), the top filtered keywords are: help (94), practice (91), datasets (86), better (80), charts (77).</p>
+              <p><strong>Interpretation:</strong> Recurring keywords highlight themes respondents discuss most often (e.g., tutorials, datasets, documentation).</p>
+              <p><strong>Recommendation:</strong> Read representative anonymized comments alongside keyword counts before finalizing action plans.</p>
+              <p class="muted small">Keyword frequency does not capture sarcasm or full sentiment nuance.</p>
+            </div>
+            
+  <footer>Developed by Mohammad Tashfeen &bull; Synthetic demonstration data — no real PII collected.</footer>
+</div>
+</body>
+</html>

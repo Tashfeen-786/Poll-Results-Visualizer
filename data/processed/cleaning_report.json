@@ -1,0 +1,373 @@
+{
+  "raw_rows": 618,
+  "cleaned_rows": 600,
+  "exact_duplicates_removed": 18,
+  "id_duplicates_removed": 0,
+  "duplicates_removed": 18,
+  "standardized_cells": 94,
+  "invalid_ratings_flagged": 14,
+  "invalid_timestamps_flagged": 3,
+  "records_missing_all_questions_removed": 0,
+  "missing_before": [
+    {
+      "column": "feedback_text",
+      "field_type": "Optional / Metadata",
+      "missing_count": 92,
+      "missing_pct": 14.89,
+      "valid_count": 526
+    },
+    {
+      "column": "recommendation_score",
+      "field_type": "Optional / Metadata",
+      "missing_count": 16,
+      "missing_pct": 2.59,
+      "valid_count": 602
+    },
+    {
+      "column": "overall_satisfied",
+      "field_type": "Critical",
+      "missing_count": 8,
+      "missing_pct": 1.29,
+      "valid_count": 610
+    },
+    {
+      "column": "satisfaction_rating",
+      "field_type": "Critical",
+      "missing_count": 8,
+      "missing_pct": 1.29,
+      "valid_count": 610
+    },
+    {
+      "column": "preferred_tool",
+      "field_type": "Critical",
+      "missing_count": 6,
+      "missing_pct": 0.97,
+      "valid_count": 612
+    },
+    {
+      "column": "timestamp",
+      "field_type": "Optional / Metadata",
+      "missing_count": 1,
+      "missing_pct": 0.16,
+      "valid_count": 617
+    },
+    {
+      "column": "age_group",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    },
+    {
+      "column": "learning_resources",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    },
+    {
+      "column": "poll_id",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    },
+    {
+      "column": "region",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    },
+    {
+      "column": "respondent_id",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    },
+    {
+      "column": "study_track",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 618
+    }
+  ],
+  "missing_after": [
+    {
+      "column": "feedback_text",
+      "field_type": "Optional / Metadata",
+      "missing_count": 91,
+      "missing_pct": 15.17,
+      "valid_count": 509
+    },
+    {
+      "column": "recommendation_score",
+      "field_type": "Optional / Metadata",
+      "missing_count": 20,
+      "missing_pct": 3.33,
+      "valid_count": 580
+    },
+    {
+      "column": "satisfaction_rating",
+      "field_type": "Critical",
+      "missing_count": 15,
+      "missing_pct": 2.5,
+      "valid_count": 585
+    },
+    {
+      "column": "overall_satisfied",
+      "field_type": "Critical",
+      "missing_count": 8,
+      "missing_pct": 1.33,
+      "valid_count": 592
+    },
+    {
+      "column": "preferred_tool",
+      "field_type": "Critical",
+      "missing_count": 6,
+      "missing_pct": 1.0,
+      "valid_count": 594
+    },
+    {
+      "column": "date",
+      "field_type": "Optional / Metadata",
+      "missing_count": 4,
+      "missing_pct": 0.67,
+      "valid_count": 596
+    },
+    {
+      "column": "day_of_week",
+      "field_type": "Optional / Metadata",
+      "missing_count": 4,
+      "missing_pct": 0.67,
+      "valid_count": 596
+    },
+    {
+      "column": "month",
+      "field_type": "Optional / Metadata",
+      "missing_count": 4,
+      "missing_pct": 0.67,
+      "valid_count": 596
+    },
+    {
+      "column": "timestamp",
+      "field_type": "Optional / Metadata",
+      "missing_count": 4,
+      "missing_pct": 0.67,
+      "valid_count": 596
+    },
+    {
+      "column": "week",
+      "field_type": "Optional / Metadata",
+      "missing_count": 4,
+      "missing_pct": 0.67,
+      "valid_count": 596
+    },
+    {
+      "column": "age_group",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "feedback_length",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "feedback_word_count",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "learning_resources",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "poll_id",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "region",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "respondent_id",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    },
+    {
+      "column": "study_track",
+      "field_type": "Optional / Metadata",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "valid_count": 600
+    }
+  ],
+  "invalid_values_table": [
+    {
+      "column": "satisfaction_rating",
+      "row_index": 5,
+      "respondent_id": "RESP-0006",
+      "raw_value": "7",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 127,
+      "respondent_id": "RESP-0125",
+      "raw_value": "10",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 249,
+      "respondent_id": "RESP-0243",
+      "raw_value": "6",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 261,
+      "respondent_id": "RESP-0254",
+      "raw_value": "N/A",
+      "reason": "Non-numeric rating value"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 263,
+      "respondent_id": "RESP-0256",
+      "raw_value": "0",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 307,
+      "respondent_id": "RESP-0300",
+      "raw_value": "-2",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 308,
+      "respondent_id": "RESP-0300",
+      "raw_value": "-2",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 391,
+      "respondent_id": "RESP-0380",
+      "raw_value": "four",
+      "reason": "Non-numeric rating value"
+    },
+    {
+      "column": "satisfaction_rating",
+      "row_index": 609,
+      "respondent_id": "RESP-0592",
+      "raw_value": "99",
+      "reason": "Out of permitted range [1, 5]"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 62,
+      "respondent_id": "RESP-0063",
+      "raw_value": "high",
+      "reason": "Non-numeric rating value"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 119,
+      "respondent_id": "RESP-0117",
+      "raw_value": "15",
+      "reason": "Out of permitted range [0, 10]"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 146,
+      "respondent_id": "RESP-0144",
+      "raw_value": "ten",
+      "reason": "Non-numeric rating value"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 358,
+      "respondent_id": "RESP-0347",
+      "raw_value": "11",
+      "reason": "Out of permitted range [0, 10]"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 447,
+      "respondent_id": "RESP-0436",
+      "raw_value": "20",
+      "reason": "Out of permitted range [0, 10]"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 545,
+      "respondent_id": "RESP-0531",
+      "raw_value": "-1",
+      "reason": "Out of permitted range [0, 10]"
+    },
+    {
+      "column": "recommendation_score",
+      "row_index": 546,
+      "respondent_id": "RESP-0531",
+      "raw_value": "-1",
+      "reason": "Out of permitted range [0, 10]"
+    }
+  ],
+  "invalid_timestamps_table": [
+    {
+      "row_index": 203,
+      "respondent_id": "RESP-0199",
+      "raw_value": "TBD",
+      "reason": "Unparseable date/time format"
+    },
+    {
+      "row_index": 315,
+      "respondent_id": "RESP-0307",
+      "raw_value": "<blank>",
+      "reason": "Missing timestamp"
+    },
+    {
+      "row_index": 319,
+      "respondent_id": "RESP-0310",
+      "raw_value": "invalid-date",
+      "reason": "Unparseable date/time format"
+    },
+    {
+      "row_index": 607,
+      "respondent_id": "RESP-0590",
+      "raw_value": "2026-13-45",
+      "reason": "Unparseable date/time format"
+    }
+  ],
+  "warnings_before": [
+    "Found 18 exact duplicate row(s).",
+    "Found 16 invalid/out-of-range rating value(s).",
+    "Found 4 missing or unparseable timestamp(s)."
+  ],
+  "warnings_after": [
+    "Found 4 missing or unparseable timestamp(s)."
+  ]
+}

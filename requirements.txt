@@ -1,0 +1,16 @@
+# Poll Results Visualizer — Python 3.12+ Dependencies (CPU-only, Offline-Ready)
+# Developed by Mohammad Tashfeen
+
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.20.0
+wordcloud>=1.9.3
+streamlit>=1.38.0
+openpyxl>=3.1.2
+scipy>=1.12.0
+scikit-learn>=1.4.0
+Pillow>=10.2.0
+pytest>=8.0.0
+python-pptx>=1.0.0

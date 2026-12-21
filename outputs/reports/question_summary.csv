@@ -1,0 +1,7 @@
+question_id,question_type,question_column,question_text,valid_responses,missing_responses,completion_rate_pct
+Q1,single_choice,preferred_tool,Which primary analytics or learning tool do you prefer?,594,6,99.0
+Q2,multiple_select,learning_resources,Which additional learning resources do you use regularly? (Select all that apply),600,0,100.0
+Q3,yes_no,overall_satisfied,Are you satisfied with your selected primary tool overall?,592,8,98.67
+Q4,likert,satisfaction_rating,How satisfied are you with the learning resources available for your preferred tool?,585,15,97.5
+Q5,numeric_rating,recommendation_score,How likely are you to recommend this tool to a fellow student? (0–10),580,20,96.67
+Q6,open_text,feedback_text,What improvement would you suggest for your preferred tool or learning resources?,509,91,84.83
