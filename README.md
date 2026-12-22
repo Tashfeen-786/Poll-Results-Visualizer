@@ -4,7 +4,7 @@
 
 **Developed by Mohammad Tashfeen**
 
-![Overview Dashboard](images/screenshots/01_overview_dashboard.png)
+![Question Response Summary](images/graphs/13_question_response_summary.png)
 
 ---
 
@@ -74,21 +74,23 @@ Runs **100% locally on CPU** after dependency installation — no GPU, no paid A
 
 ---
 
-## Dashboard Screenshots (Genuine Captures)
+## Available Analytical Visualizations
 
-| Multiple-Choice Analysis | Yes / No Analysis |
+The repository contains 14 committed PNG charts in `images/graphs/`. These are the actual analytical visualizations available in the repository.
+
+| Multiple-Choice Results | Yes / No Responses |
 | --- | --- |
-| ![Multiple Choice](images/screenshots/05_multiple_choice_analysis.png) | ![Yes No](images/screenshots/06_yes_no_analysis.png) |
+| ![Multiple Choice Results](images/graphs/01_multiple_choice_bar.png) | ![Yes No Responses](images/graphs/03_yes_no_donut.png) |
 
-| Regional & Demographic Comparison | Feedback Word Cloud & Keywords |
+| Regional Comparison | Feedback Word Cloud |
 | --- | --- |
-| ![Regional](images/screenshots/08_regional_comparison.png) | ![Feedback](images/screenshots/11_feedback_wordcloud.png) |
+| ![Regional Comparison](images/graphs/06_region_comparison.png) | ![Feedback Word Cloud](images/graphs/11_feedback_wordcloud.png) |
 
-| Insights & Exportable Reports | Data Quality Audit Report |
+| Question Response Summary | Multiple-Select Resources |
 | --- | --- |
-| ![Insights](images/screenshots/13_insights_page.png) | ![Quality](images/screenshots/04_data_quality_report.png) |
+| ![Question Response Summary](images/graphs/13_question_response_summary.png) | ![Multiple-Select Resources](images/graphs/14_multiple_select_resources.png) |
 
-*All 15 genuine screenshots live in `images/screenshots/`. All 14 static high-DPI PNG charts live in `outputs/charts/` and `images/graphs/`.*
+The same chart files are also included in `outputs/charts/`.
 
 ---
 
@@ -151,18 +153,14 @@ Poll-Results-Visualizer/
 ---
 
 ## Documentation Index
-- [`docs/PROJECT_OVERVIEW.md`](docs/PROJECT_OVERVIEW.md) — Objectives, 10 key questions, industry relevance
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Text architecture diagram & module responsibilities
-- [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) — Field specs across wide, long & catalog tables
-- [`docs/DATA_PROCESSING.md`](docs/DATA_PROCESSING.md) — Cleaning rules & improvements over naive scripts
-- [`docs/ANALYTICS_METHODOLOGY.md`](docs/ANALYTICS_METHODOLOGY.md) — Denominator rules & statistical tests
-- [`docs/TEXT_ANALYSIS.md`](docs/TEXT_ANALYSIS.md) — WordCloud & heuristic lexicon sentiment disclosure
-- [`docs/INSTALLATION_GUIDE.md`](docs/INSTALLATION_GUIDE.md) — Copy-paste Windows PowerShell guide
-- [`docs/TESTING_REPORT.md`](docs/TESTING_REPORT.md) — Full Pytest 24/24 & visual verification report
-- [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md) — Common errors & fixes
-- [`docs/INTERVIEW_PREPARATION.md`](docs/INTERVIEW_PREPARATION.md) — 10 Q&As, HR & technical pitches
-- [`docs/GITHUB_AND_PORTFOLIO_GUIDE.md`](docs/GITHUB_AND_PORTFOLIO_GUIDE.md) — Git commands, Resume, LinkedIn & Instagram copy
-- [`docs/PRESENTATION_SCRIPT_AND_EXPLANATIONS.md`](docs/PRESENTATION_SCRIPT_AND_EXPLANATIONS.md) — 3-min demo script & viva tips
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Architecture overview and module responsibilities
+- [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md) — Dataset fields and table specifications
+- [`docs/DATA_PROCESSING.md`](docs/DATA_PROCESSING.md) — Data-cleaning and processing rules
+- [`docs/ANALYTICS_METHODOLOGY.md`](docs/ANALYTICS_METHODOLOGY.md) — Denominator rules and statistical methods
+- [`docs/INSTALLATION_GUIDE.md`](docs/INSTALLATION_GUIDE.md) — Windows installation and run instructions
+- [`docs/INTERVIEW_PREPARATION.md`](docs/INTERVIEW_PREPARATION.md) — Interview and project explanation preparation
+- [`docs/GITHUB_AND_PORTFOLIO_GUIDE.md`](docs/GITHUB_AND_PORTFOLIO_GUIDE.md) — GitHub, resume, LinkedIn and Instagram guidance
+- [`docs/PRESENTATION_SCRIPT_AND_EXPLANATIONS.md`](docs/PRESENTATION_SCRIPT_AND_EXPLANATIONS.md) — Project presentation script and explanations
 
 ---
 
