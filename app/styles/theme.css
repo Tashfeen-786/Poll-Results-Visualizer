@@ -1,0 +1,53 @@
+/* Poll Results Visualizer — layout and footer polish. */
+
+/*
+ * Keep the footer at the bottom of short pages without fixing it over content.
+ * On longer pages, it naturally follows the page content after scrolling.
+ */
+[data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"] {
+    min-height: calc(100vh - 5rem);
+    display: flex;
+    flex-direction: column;
+}
+
+[data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"]
+    > div[data-testid="stElementContainer"]:last-child {
+    margin-top: auto;
+}
+
+/* Compact, understated footer that matches the dark dashboard theme. */
+.prv-footer {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.9rem 0.75rem 0.35rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+    color: rgba(226, 232, 240, 0.72);
+    font-size: 0.78rem;
+    line-height: 1.55;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.prv-footer strong {
+    color: rgba(248, 250, 252, 0.94);
+    font-weight: 650;
+}
+
+.prv-footer span {
+    display: inline-block;
+    margin-top: 0.18rem;
+    color: rgba(203, 213, 225, 0.62);
+    font-size: 0.72rem !important;
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] > div[data-testid="stVerticalBlock"] {
+        min-height: calc(100vh - 3.5rem);
+    }
+
+    .prv-footer {
+        padding: 0.75rem 0.25rem 0.25rem;
+        font-size: 0.74rem;
+    }
+}
